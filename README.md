@@ -4,7 +4,7 @@
 
 [版本下载](#版本下载) · [功能展示](#功能展示) · [安装与搭配](#安装与搭配) · [发行目录](https://github.com/Mrosunn/Xperia-1-III-Modules/releases)
 
-**8 个独立项目**　·　2 个可直接安装，6 个需在电脑上组装。点击项目名查看完整说明，点击版本号查看对应的发行页、实机截图和校验值。
+**9 个独立项目**　·　2 个可直接安装，7 个需在电脑上组装。点击项目名查看完整说明，点击版本号查看对应的发行页、实机截图和校验值。
 
 ## 版本下载
 
@@ -15,13 +15,14 @@
 | [系统增强](https://github.com/Mrosunn/Xperia-System-Enhancements) | 下拉音效卡片、小窗、键盘配色与节电计划 | [0.5.113](https://github.com/Mrosunn/Xperia-System-Enhancements/releases/tag/v0.5.113) | [组装包](https://github.com/Mrosunn/Xperia-System-Enhancements/releases/download/v0.5.113/Xperia-System-Enhancements-0.5.113-kit.zip) · [脚本](https://github.com/Mrosunn/Xperia-System-Enhancements/releases/download/v0.5.113/assemble.py) · [依赖](https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/tools/REQUIRED.json) |
 | [图像与视频增强](https://github.com/Mrosunn/Xperia-Video-Enhancement) | 自动全屏、图片增强、实时 HDR 与额外亮度 | [2.9.159-extra](https://github.com/Mrosunn/Xperia-Video-Enhancement/releases/tag/v2.9.159-extra) | [组装包](https://github.com/Mrosunn/Xperia-Video-Enhancement/releases/download/v2.9.159-extra/Xperia-Video-Enhancement-2.9.159-extra-kit.zip) · [脚本](https://github.com/Mrosunn/Xperia-Video-Enhancement/releases/download/v2.9.159-extra/assemble.py) · [依赖](https://github.com/Mrosunn/Xperia-Video-Enhancement/blob/v2.9.159-extra/tools/REQUIRED.json) |
 | [摄影大师增强](https://github.com/Mrosunn/Xperia-PhotoPro-Burst) | 超高连拍、HDR 连拍与主摄快速夜景 | [0.1.36](https://github.com/Mrosunn/Xperia-PhotoPro-Burst/releases/tag/v0.1.36) | [组装包](https://github.com/Mrosunn/Xperia-PhotoPro-Burst/releases/download/v0.1.36/Xperia-PhotoPro-Burst-0.1.36-kit.zip) · [脚本](https://github.com/Mrosunn/Xperia-PhotoPro-Burst/releases/download/v0.1.36/assemble.py) · [依赖](https://github.com/Mrosunn/Xperia-PhotoPro-Burst/blob/v0.1.36/tools/REQUIRED.json) |
+| [三摄拍照与录像算法](https://github.com/Mrosunn/Xperia-Camera-Algorithms) | 高光控制、低光 HDR、白平衡与录像防抖 | [0.3.2](https://github.com/Mrosunn/Xperia-Camera-Algorithms/releases/tag/v0.3.2) | [组装包](https://github.com/Mrosunn/Xperia-Camera-Algorithms/releases/download/v0.3.2/Xperia-Camera-Algorithms-0.3.2-kit.zip) · [脚本](https://github.com/Mrosunn/Xperia-Camera-Algorithms/releases/download/v0.3.2/assemble.py) · [依赖](https://github.com/Mrosunn/Xperia-Camera-Algorithms/blob/v0.3.2/tools/REQUIRED.json) |
 | [音频设定扩展](https://github.com/Mrosunn/Xperia-Audio) | 按设备调音，查看原采样输出 | [0.2.34](https://github.com/Mrosunn/Xperia-Audio/releases/tag/v0.2.34) | [组装包](https://github.com/Mrosunn/Xperia-Audio/releases/download/v0.2.34/Xperia-Audio-0.2.34-kit.zip) · [脚本](https://github.com/Mrosunn/Xperia-Audio/releases/download/v0.2.34/assemble.py) · [依赖](https://github.com/Mrosunn/Xperia-Audio/blob/v0.2.34/tools/REQUIRED.json) |
 | [蝰蛇音效精简驱动](https://github.com/Mrosunn/Xperia-ViPER-Lite) | 蝰蛇音效处理，配合音频设定使用 | [0.1.0](https://github.com/Mrosunn/Xperia-ViPER-Lite/releases/tag/v0.1.0) | [组装包](https://github.com/Mrosunn/Xperia-ViPER-Lite/releases/download/v0.1.0/Xperia-ViPER-Lite-0.1.0-kit.zip) · [脚本](https://github.com/Mrosunn/Xperia-ViPER-Lite/releases/download/v0.1.0/assemble.py) · [依赖](https://github.com/Mrosunn/Xperia-ViPER-Lite/blob/v0.1.0/tools/REQUIRED.json) |
 | [Material 音乐小组件](https://github.com/Mrosunn/Material-Music-Widget) | 专辑封面、播放控制与波浪进度条 | [1.1.18](https://github.com/Mrosunn/Material-Music-Widget/releases/tag/v1.1.18) | [组装包](https://github.com/Mrosunn/Material-Music-Widget/releases/download/v1.1.18/Material-Music-Widget-1.1.18-kit.zip) · [脚本](https://github.com/Mrosunn/Material-Music-Widget/releases/download/v1.1.18/assemble.py) · [依赖](https://github.com/Mrosunn/Material-Music-Widget/blob/v1.1.18/tools/REQUIRED.json) |
 | [桌面主题刷新](https://github.com/Mrosunn/Xperia-Launcher-Theme) | Nothing 桌面小组件跟随系统主题 | [0.5.1](https://github.com/Mrosunn/Xperia-Launcher-Theme/releases/tag/v0.5.1) | **[模块 ZIP](https://github.com/Mrosunn/Xperia-Launcher-Theme/releases/download/v0.5.1/XperiaLauncherTheme-0.5.1-Magisk.zip)** |
 | [三代触感微调](https://github.com/Mrosunn/Xperia-Click) | 缩短点按间隔，减轻收尾余震 | [1.5.4](https://github.com/Mrosunn/Xperia-Click/releases/tag/v1.5.4) | **[模块 ZIP](https://github.com/Mrosunn/Xperia-Click/releases/download/v1.5.4/Xperia-IV-Click-PDX215-1.5.4.zip)** |
 
-**正在整理，暂未开放下载：**分辨率平滑切换改造 1.2-smooth.33、电影大师高速录像入口 0.2.0、全焦段高速录像配置 0.1.1、三摄拍照与录像算法 0.3.2、三代温控优化 5.10.0。
+**正在整理，暂未开放下载：**分辨率平滑切换改造 1.2-smooth.33、电影大师高速录像入口 0.2.0、全焦段高速录像配置 0.1.1、三代温控优化 5.10.0。
 
 ## 功能展示
 
@@ -42,6 +43,12 @@
 **超高连拍和 HDR 连拍实拍，计数显示张数**
 
 <a href="https://github.com/Mrosunn/Xperia-PhotoPro-Burst/blob/v0.1.36/docs/images/burst-fast.jpg"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-PhotoPro-Burst/v0.1.36/docs/images/burst-fast.jpg" width="360" alt="超高连拍 · 实际拍摄与处理队列" /></a> <a href="https://github.com/Mrosunn/Xperia-PhotoPro-Burst/blob/v0.1.36/docs/images/burst-hdr.jpg"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-PhotoPro-Burst/v0.1.36/docs/images/burst-hdr.jpg" width="360" alt="HDR 高速连拍 · 实际拍摄" /></a>
+
+### [三摄拍照与录像算法 · 0.3.2](https://github.com/Mrosunn/Xperia-Camera-Algorithms)
+
+三摄使用四代自动白平衡。16 mm 保留三代 HDR，24、70、105 mm 使用四代双 HDR。单拍按场景判断高光，录像按模式使用频闪处理和标准防抖。
+
+先装全焦段高速录像配置，再安装算法模块。[查看镜头说明、实机图和 0.3.2 下载](https://github.com/Mrosunn/Xperia-Camera-Algorithms/releases/tag/v0.3.2)。
 
 ### [图像与视频增强](https://github.com/Mrosunn/Xperia-Video-Enhancement)
 
