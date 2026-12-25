@@ -31,9 +31,13 @@
 
 在拍摄模式里选「连拍：超高」或「HDR 连拍：高」，按住快门拍摄。快速夜景在 BASIC 的 24 mm 单张模式下单独开启。
 
-**档位选择与夜景入口**
+**两种新增连拍档位**
 
-<a href="https://github.com/Mrosunn/Xperia-PhotoPro-Burst/blob/v0.1.36/docs/images/burst-modes.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-PhotoPro-Burst/v0.1.36/docs/images/burst-modes.png" width="290" alt="摄影大师 · 新增连拍档位" /></a> <a href="https://github.com/Mrosunn/Xperia-PhotoPro-Burst/blob/v0.1.36/docs/images/night.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-PhotoPro-Burst/v0.1.36/docs/images/night.png" width="355" alt="BASIC 主摄 · 快速夜景" /></a>
+<a href="https://github.com/Mrosunn/Xperia-PhotoPro-Burst/blob/v0.1.36/docs/images/burst-modes.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-PhotoPro-Burst/v0.1.36/docs/images/burst-modes.png" width="715" alt="摄影大师 · 新增连拍档位" /></a>
+
+**BASIC 主摄夜景入口**
+
+<a href="https://github.com/Mrosunn/Xperia-PhotoPro-Burst/blob/v0.1.36/docs/images/night.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-PhotoPro-Burst/v0.1.36/docs/images/night.png" width="485" alt="BASIC 主摄 · 快速夜景" /></a>
 
 **超高连拍和 HDR 连拍实拍，计数显示张数**
 
@@ -59,21 +63,33 @@
 
 收起时显示已打开的音效，展开后查看实际处理状态。原采样优先时，蝰蛇会让出音频通路。
 
-**外放：蝰蛇工作中 · 有线：原采样 44100 Hz**
+**收起：已启用的音效 · 展开：蝰蛇正在处理**
 
-<a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/viper-live.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/viper-live.png" width="360" alt="外放：蝰蛇音效正在工作" /></a> <a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/panel-expanded.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/panel-expanded.png" width="360" alt="展开：有线耳机原采样 44100 Hz" /></a>
+<a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/panel-collapsed.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/panel-collapsed.png" width="360" alt="收起：已开启的音效" /></a> <a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/viper-live.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/viper-live.png" width="360" alt="外放：蝰蛇音效正在工作" /></a>
 
-**最近任务的小窗与分屏 · 键盘配色 · 节电计划**
+**有线：蝰蛇让出，原采样 44100 Hz**
 
-<a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/window-menu.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/window-menu.png" width="235" alt="最近任务中的小窗与分屏" /></a> <a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/keyboard-colors.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/keyboard-colors.png" width="235" alt="输入法配色" /></a> <a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/schedule-mode.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/schedule-mode.png" width="235" alt="节电计划" /></a>
+<a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/panel-expanded.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/panel-expanded.png" width="365" alt="展开：有线耳机原采样 44100 Hz" /></a>
+
+**最近任务的小窗与分屏 · 键盘配色**
+
+<a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/window-menu.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/window-menu.png" width="325" alt="最近任务中的小窗与分屏" /></a> <a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/keyboard-colors.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/keyboard-colors.png" width="305" alt="输入法配色" /></a>
+
+**定时节电 · 点按反馈**
+
+<a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/schedule-mode.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/schedule-mode.png" width="325" alt="节电计划" /></a> <a href="https://github.com/Mrosunn/Xperia-System-Enhancements/blob/v0.5.113/docs/images/click-selection.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-System-Enhancements/v0.5.113/docs/images/click-selection.png" width="325" alt="点按效果" /></a>
 
 ### [音频设定与蝰蛇音效](https://github.com/Mrosunn/Xperia-Audio)
 
 从「声音 → 音频设定」进入，为不同输出设备分别调节。
 
-**实时处理状态与立体声调节**
+**音频设定中的实际工作状态**
 
-<a href="https://github.com/Mrosunn/Xperia-Audio/blob/v0.2.34/docs/images/effects-live.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-Audio/v0.2.34/docs/images/effects-live.png" width="340" alt="实际生效的四项处理" /></a> <a href="https://github.com/Mrosunn/Xperia-Audio/blob/v0.2.34/docs/images/stereo-ui.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-Audio/v0.2.34/docs/images/stereo-ui.png" width="300" alt="立体声" /></a>
+<a href="https://github.com/Mrosunn/Xperia-Audio/blob/v0.2.34/docs/images/effects-live.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-Audio/v0.2.34/docs/images/effects-live.png" width="560" alt="实际生效的四项处理" /></a>
+
+**脉冲卷积与立体声调节**
+
+<a href="https://github.com/Mrosunn/Xperia-Audio/blob/v0.2.34/docs/images/impulse.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-Audio/v0.2.34/docs/images/impulse.png" width="340" alt="脉冲卷积器" /></a> <a href="https://github.com/Mrosunn/Xperia-Audio/blob/v0.2.34/docs/images/stereo-ui.png"><img src="https://raw.githubusercontent.com/Mrosunn/Xperia-Audio/v0.2.34/docs/images/stereo-ui.png" width="315" alt="立体声" /></a>
 
 ### [Material 音乐小组件](https://github.com/Mrosunn/Material-Music-Widget)
 
